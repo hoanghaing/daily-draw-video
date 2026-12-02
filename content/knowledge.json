@@ -350,7 +350,7 @@
   },
   {
     "id": "k-023",
-    "status": "queued",
+    "status": "used",
     "hook": "Cỗ Xe không phải là chạy nhanh.",
     "lines": [
       "Đà tiến được giữ vững giữa những lực đối nghịch.",
