@@ -366,7 +366,7 @@
   },
   {
     "id": "k-024",
-    "status": "queued",
+    "status": "used",
     "hook": "Giáo Hoàng hỏi: điều bạn được dạy còn vừa với bạn không?",
     "lines": [
       "Xuôi: một người thầy hay một lối đi đáng để học.",
