@@ -382,7 +382,7 @@
   },
   {
     "id": "k-025",
-    "status": "queued",
+    "status": "used",
     "hook": "Phán Xét là tiếng gọi, không phải bản án.",
     "lines": [
       "Đây là khoảnh khắc nhìn lại mình thật thà.",
