@@ -446,7 +446,7 @@
   },
   {
     "id": "k-029",
-    "status": "queued",
+    "status": "used",
     "hook": "Đọc trải bài 3 lá: bắt đầu từ đâu?",
     "lines": [
       "Ba lá là một câu chuyện ngắn: mở đầu, giữa, kết.",
