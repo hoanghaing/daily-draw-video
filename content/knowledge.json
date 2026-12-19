@@ -461,7 +461,7 @@
   },
   {
     "id": "k-030",
-    "status": "queued",
+    "status": "used",
     "hook": "Tarot không nói bạn sẽ gặp gì ngày mai.",
     "lines": [
       "Lá bài không biết tương lai của bạn.",
